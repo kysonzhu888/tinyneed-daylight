@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Permanent Daylight Saving Time Calculator by City</title>
+    <meta name="description" content="See how permanent daylight saving time would change winter sunrise, sunset, dark school mornings, and evening light in major U.S. cities.">
+    <link rel="canonical" href="https://daylight.tinyneed.com/">
+    <meta name="theme-color" content="#10233f">
+    <meta name="google-adsense-account" content="ca-pub-7896672979027584">
+    <meta property="og:title" content="What would permanent daylight time feel like in your city?">
+    <meta property="og:description" content="Compare current clock changes with permanent daylight time and permanent standard time.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://daylight.tinyneed.com/">
+    <meta name="twitter:card" content="summary_large_image">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7896672979027584" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/styles.css?v=20260715-1">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Permanent Daylight Saving Time Impact Calculator",
+        "url": "https://daylight.tinyneed.com/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "description": "Compare sunrise and sunset clock times under current U.S. rules, permanent daylight time, and permanent standard time."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Has permanent daylight saving time become law?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. The U.S. House passed H.R. 139 on July 14, 2026, but Senate action is still required before it could become law." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does permanent daylight saving time create more daylight?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. It changes the clock labels attached to sunrise and sunset; it does not change the amount of daylight." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why are Arizona and Hawaii different?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Most of Arizona and all of Hawaii currently remain on standard time instead of changing clocks seasonally. This calculator models their current opt-out as unchanged." }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="https://tinyneed.com/" aria-label="TinyNeed home">
+        <span class="brand-mark" aria-hidden="true">Tn</span>
+        <span>Daylight Impact</span>
+      </a>
+      <nav aria-label="Site navigation">
+        <a href="#calculator">Calculator</a>
+        <a href="#method">Method</a>
+        <a href="#faq">FAQ</a>
+        <a href="/about/">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Permanent DST scenario calculator</p>
+          <h1>What would permanent daylight time feel like where you live?</h1>
+          <p class="hero-text">See the tradeoff in clock time: darker winter mornings, later evening light, and no twice-yearly clock change.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#calculator">Check your city</a>
+            <span>Free · no login · 51 U.S. cities</span>
+          </div>
+        </div>
+        <div class="sky-card" aria-label="Illustration of a later winter sunrise">
+          <div class="sky-stars" aria-hidden="true"></div>
+          <div class="sun-disc" aria-hidden="true"></div>
+          <div class="horizon" aria-hidden="true"></div>
+          <div class="sky-label morning-label"><span>7:30 AM</span><strong>Still dark?</strong></div>
+          <div class="sky-label evening-label"><span>5:30 PM</span><strong>Still light?</strong></div>
+        </div>
+      </section>
+
+      <aside class="bill-status" aria-label="Legislative status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <div>
+          <strong>Scenario, not current law</strong>
+          <p>The House passed H.R. 139 on July 14, 2026. Senate action is still required. Last checked July 15, 2026.</p>
+        </div>
+        <a href="https://energycommerce.house.gov/posts/house-passes-legislation-to-make-daylight-saving-time-permanent" target="_blank" rel="noreferrer">Official status ↗</a>
+      </aside>
+
+      <section class="calculator-section" id="calculator">
+        <div class="section-heading">
+          <p class="eyebrow">City comparison</p>
+          <h2>Move the clock, not the sun.</h2>
+          <p>Choose a city to compare three possible clock policies using representative 2027 solar times.</p>
+        </div>
+
+        <div class="city-control">
+          <label for="city-select">U.S. city</label>
+          <div class="select-wrap">
+            <select id="city-select" data-city-select>
+              <option value="seattle">Seattle, WA</option>
+            </select>
+          </div>
+          <button type="button" class="share-button" data-share-button>Share this result</button>
+          <span class="share-status" data-share-status role="status"></span>
+        </div>
+
+        <article class="result-callout">
+          <div>
+            <p class="result-location" data-location-title>Seattle, WA</p>
+            <span data-location-note>Representative 2027 solar times at the city center.</span>
+          </div>
+          <div>
+            <h2 data-result-headline>Calculating the winter impact…</h2>
+            <p data-result-summary></p>
+          </div>
+        </article>
+
+        <div class="scenario-grid" data-scenario-grid aria-live="polite"></div>
+      </section>
+
+      <section class="chart-section" aria-labelledby="chart-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Month by month</p>
+          <h2 id="chart-title">When daylight lands on the clock</h2>
+          <p>Each bar runs from estimated sunrise to sunset on the 15th of the month. The sunlit duration stays the same.</p>
+        </div>
+        <div class="chart-card">
+          <div class="chart-axis" aria-hidden="true">
+            <span>3 AM</span><span>9 AM</span><span>3 PM</span><span>9 PM</span><span>Midnight</span>
+          </div>
+          <div class="monthly-chart" data-monthly-chart></div>
+          <div class="chart-legend">
+            <span><i class="legend-current"></i>Current rules</span>
+            <span><i class="legend-daylight"></i>Permanent daylight time</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="method-section" id="method">
+        <div class="section-heading compact">
+          <p class="eyebrow">How it works</p>
+          <h2>A transparent policy simulation</h2>
+        </div>
+        <div class="method-grid">
+          <article>
+            <span>01</span>
+            <h3>Solar position</h3>
+            <p>Latitude, longitude, and date estimate sunrise and sunset at an unobstructed horizon.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Clock policy</h3>
+            <p>The same solar event is labeled using current seasonal rules, permanent daylight time, or permanent standard time.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Everyday thresholds</h3>
+            <p>The calculator counts mornings before sunrise at 7:30 AM and evenings with light after 5:30 PM.</p>
+          </article>
+        </div>
+        <p class="method-note">Times are estimates and may differ by several minutes because of elevation, terrain, and atmospheric conditions. This tool is informational and does not predict whether the bill will pass.</p>
+      </section>
+
+      <section class="faq-section" id="faq">
+        <div class="section-heading compact">
+          <p class="eyebrow">Questions people are asking</p>
+          <h2>Permanent daylight time FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Has permanent daylight saving time become law?</summary>
+            <p>No. The House passed H.R. 139 on July 14, 2026, but Senate action is still required before it could become law.</p>
+          </details>
+          <details>
+            <summary>Would permanent daylight time create more daylight?</summary>
+            <p>No. It would move winter sunrise and sunset one hour later on the clock in places that currently change clocks. The daylight duration is identical.</p>
+          </details>
+          <details>
+            <summary>What happens in Arizona and Hawaii?</summary>
+            <p>Most of Arizona and all of Hawaii currently avoid seasonal clock changes. This calculator assumes their opt-out remains unchanged; the Navajo Nation is a local exception not modeled here.</p>
+          </details>
+          <details>
+            <summary>How accurate are the sunrise and sunset estimates?</summary>
+            <p>They use a standard astronomical approximation for the city center and an unobstructed horizon. Local terrain and atmospheric conditions can shift the observed time by several minutes.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="sources-section">
+        <h2>Primary sources</h2>
+        <p>
+          <a href="https://energycommerce.house.gov/posts/house-passes-legislation-to-make-daylight-saving-time-permanent" target="_blank" rel="noreferrer">House passage of H.R. 139 ↗</a>
+          <a href="https://www.transportation.gov/regulations/daylight-saving-time" target="_blank" rel="noreferrer">U.S. DOT daylight saving rules ↗</a>
+          <a href="https://www.ncsl.org/transportation/daylight-saving-time-state-legislation" target="_blank" rel="noreferrer">State legislation tracker ↗</a>
+          <a href="https://gml.noaa.gov/grad/solcalc/" target="_blank" rel="noreferrer">NOAA solar calculator ↗</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="https://tinyneed.com/"><span class="brand-mark">Tn</span><span>TinyNeed</span></a>
+      <p>Small practical tools for very specific questions.</p>
+      <nav aria-label="Footer links">
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </footer>
+
+    <script type="module" src="/script.js?v=20260715-1"></script>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8766e0f1c5cf486f81c867118dce77c5"}'></script>
+  </body>
+</html>
