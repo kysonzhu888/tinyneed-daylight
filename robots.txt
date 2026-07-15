@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daylight.tinyneed.com/sitemap.xml
